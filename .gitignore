@@ -1,0 +1,15 @@
+.DS_Store
+/.build
+/build
+/.swiftpm
+Package.resolved
+*.xcodeproj
+xcuserdata/
+DerivedData/
+__pycache__/
+*.pyc
+Vendor/Runtimes/**/*.log
+Vendor/Runtimes/**/*.lock
+Vendor/Runtimes/FSR4/build/fsr411_*
+
+/Tools/*/.build

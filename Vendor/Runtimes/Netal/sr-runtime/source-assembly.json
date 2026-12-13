@@ -1,0 +1,29 @@
+{
+  "schema": "netal.sr.source-assembly.v1",
+  "source_build_receipt_sha256": "1cd4f86024401dfe7d41d3fb6dcef3b6bc19a3a7660356b6877a1bfe71c549ec",
+  "source_asset_count": 630,
+  "model": "DLSS_SR_Feature1_Quality_K",
+  "scalar_contract_inputs": {
+    "lg2-input-table.bin": {
+      "bytes": 4194304,
+      "sha256": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8"
+    },
+    "lg2-output-table.bin": {
+      "bytes": 4194304,
+      "sha256": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8"
+    },
+    "ex2-input-table.bin": {
+      "bytes": 4194304,
+      "sha256": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8"
+    },
+    "ex2-output-table.bin": {
+      "bytes": 4194304,
+      "sha256": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8"
+    }
+  },
+  "scalar_contract_origin": "explicit local inputs; not independently regenerated or certified by assembly",
+  "complete_public_bootstrap": false,
+  "inference_validated": false,
+  "gameplay_validated": false,
+  "redistribution_cleared": false
+}

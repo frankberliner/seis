@@ -1,0 +1,694 @@
+{
+  "schema": "neuralstudio.re9.sr_profile.v1",
+  "origin": "source-generated topology and local DLL ABI",
+  "output": [
+    3840,
+    2160
+  ],
+  "render_reference": [
+    2560,
+    1440
+  ],
+  "arenas": {
+    "6": 41779200,
+    "7": 50135040,
+    "8": 33586560
+  },
+  "arrays": [
+    {
+      "id": 1,
+      "width": 7680,
+      "height": 4320,
+      "format": 16,
+      "channels": 1
+    },
+    {
+      "id": 2,
+      "width": 7680,
+      "height": 4320,
+      "format": 16,
+      "channels": 1
+    },
+    {
+      "id": 3,
+      "width": 3840,
+      "height": 2160,
+      "format": 16,
+      "channels": 4
+    },
+    {
+      "id": 4,
+      "width": 3840,
+      "height": 2160,
+      "format": 16,
+      "channels": 4
+    },
+    {
+      "id": 5,
+      "width": 960,
+      "height": 544,
+      "format": 16,
+      "channels": 4
+    },
+    {
+      "id": 6,
+      "width": 1,
+      "height": 1,
+      "format": 16,
+      "channels": 1
+    },
+    {
+      "id": 7,
+      "width": 2560,
+      "height": 1440,
+      "format": 16,
+      "channels": 4
+    },
+    {
+      "id": 9,
+      "width": 2560,
+      "height": 1440,
+      "format": 32,
+      "channels": 1
+    },
+    {
+      "id": 10,
+      "width": 2560,
+      "height": 1440,
+      "format": 16,
+      "channels": 2
+    },
+    {
+      "id": 11,
+      "width": 1,
+      "height": 1,
+      "format": 32,
+      "channels": 1
+    }
+  ],
+  "hiluma_input": {
+    "grid": [
+      240,
+      34,
+      1
+    ],
+    "block": [
+      16,
+      16,
+      1
+    ]
+  },
+  "hiluma_output": {
+    "grid": [
+      240,
+      135,
+      1
+    ],
+    "block": [
+      16,
+      16,
+      1
+    ]
+  },
+  "exposure_copy": {
+    "grid": [
+      1,
+      1,
+      1
+    ],
+    "block": [
+      1,
+      1,
+      1
+    ]
+  },
+  "stages": [
+    {
+      "entry": "dltss_pwin_enc0_layer",
+      "directory": "pwin/enc0",
+      "extent": [
+        960,
+        544
+      ],
+      "grid": [
+        121,
+        69,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ],
+      "relocations": [
+        {
+          "argument_offset": 8,
+          "allocation_id": 6,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 24,
+          "allocation_id": 7,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 32,
+          "allocation_id": 8,
+          "allocation_offset": 163200
+        },
+        {
+          "argument_offset": 48,
+          "allocation_id": 8,
+          "allocation_offset": 163200
+        },
+        {
+          "argument_offset": 64,
+          "allocation_id": 9,
+          "allocation_offset": 0
+        }
+      ]
+    },
+    {
+      "entry": "dltss_pwin_enc1_layer",
+      "directory": "pwin/pwin-02",
+      "extent": [
+        480,
+        272
+      ],
+      "grid": [
+        61,
+        35,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        2
+      ],
+      "relocations": [
+        {
+          "argument_offset": 8,
+          "allocation_id": 7,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 24,
+          "allocation_id": 6,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 32,
+          "allocation_id": 6,
+          "allocation_offset": 4177920
+        },
+        {
+          "argument_offset": 64,
+          "allocation_id": 9,
+          "allocation_offset": 67264
+        }
+      ]
+    },
+    {
+      "entry": "dltss_pwin_enc2_layer",
+      "directory": "pwin/pwin-03",
+      "extent": [
+        240,
+        136
+      ],
+      "grid": [
+        31,
+        18,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        2
+      ],
+      "relocations": [
+        {
+          "argument_offset": 8,
+          "allocation_id": 6,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 24,
+          "allocation_id": 7,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 32,
+          "allocation_id": 7,
+          "allocation_offset": 1566720
+        },
+        {
+          "argument_offset": 64,
+          "allocation_id": 9,
+          "allocation_offset": 215872
+        }
+      ]
+    },
+    {
+      "entry": "dltss_pwin_enc3_layer",
+      "directory": "pwin/pwin-04",
+      "extent": [
+        120,
+        68
+      ],
+      "grid": [
+        16,
+        9,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        4
+      ],
+      "relocations": [
+        {
+          "argument_offset": 8,
+          "allocation_id": 7,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 24,
+          "allocation_id": 6,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 32,
+          "allocation_id": 6,
+          "allocation_offset": 522240
+        },
+        {
+          "argument_offset": 64,
+          "allocation_id": 9,
+          "allocation_offset": 380928
+        }
+      ]
+    },
+    {
+      "entry": "dltss_pwin_enc4_layer",
+      "directory": "pwin/pwin-05",
+      "extent": [
+        60,
+        34
+      ],
+      "grid": [
+        8,
+        5,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        4
+      ],
+      "relocations": [
+        {
+          "argument_offset": 8,
+          "allocation_id": 6,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 24,
+          "allocation_id": 7,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 32,
+          "allocation_id": 7,
+          "allocation_offset": 163200
+        },
+        {
+          "argument_offset": 64,
+          "allocation_id": 9,
+          "allocation_offset": 759552
+        }
+      ]
+    },
+    {
+      "entry": "dltss_pwin_dec5_layer",
+      "directory": "pwin/pwin-06",
+      "extent": [
+        30,
+        17
+      ],
+      "grid": [
+        4,
+        3,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        8
+      ],
+      "relocations": [
+        {
+          "argument_offset": 8,
+          "allocation_id": 7,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 24,
+          "allocation_id": 8,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 64,
+          "allocation_id": 9,
+          "allocation_offset": 1384576
+        }
+      ]
+    },
+    {
+      "entry": "dltss_pwin_dec4_layer",
+      "directory": "pwin/pwin-07",
+      "extent": [
+        60,
+        34
+      ],
+      "grid": [
+        8,
+        5,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        4
+      ],
+      "relocations": [
+        {
+          "argument_offset": 8,
+          "allocation_id": 8,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 16,
+          "allocation_id": 7,
+          "allocation_offset": 163200
+        },
+        {
+          "argument_offset": 24,
+          "allocation_id": 6,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 40,
+          "allocation_id": 6,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 64,
+          "allocation_id": 9,
+          "allocation_offset": 2189952
+        }
+      ]
+    },
+    {
+      "entry": "dltss_pwin_dec3_layer",
+      "directory": "pwin/pwin-08",
+      "extent": [
+        120,
+        68
+      ],
+      "grid": [
+        16,
+        9,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        4
+      ],
+      "relocations": [
+        {
+          "argument_offset": 8,
+          "allocation_id": 6,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 16,
+          "allocation_id": 6,
+          "allocation_offset": 522240
+        },
+        {
+          "argument_offset": 24,
+          "allocation_id": 7,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 40,
+          "allocation_id": 7,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 64,
+          "allocation_id": 9,
+          "allocation_offset": 2782848
+        }
+      ]
+    },
+    {
+      "entry": "dltss_pwin_dec2_layer",
+      "directory": "pwin/pwin-09",
+      "extent": [
+        240,
+        136
+      ],
+      "grid": [
+        31,
+        18,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        2
+      ],
+      "relocations": [
+        {
+          "argument_offset": 8,
+          "allocation_id": 7,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 16,
+          "allocation_id": 7,
+          "allocation_offset": 1566720
+        },
+        {
+          "argument_offset": 24,
+          "allocation_id": 6,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 40,
+          "allocation_id": 6,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 64,
+          "allocation_id": 9,
+          "allocation_offset": 3161984
+        }
+      ]
+    },
+    {
+      "entry": "dltss_pwin_dec1_layer",
+      "directory": "pwin/pwin-10",
+      "extent": [
+        480,
+        272
+      ],
+      "grid": [
+        61,
+        35,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        2
+      ],
+      "relocations": [
+        {
+          "argument_offset": 8,
+          "allocation_id": 6,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 16,
+          "allocation_id": 6,
+          "allocation_offset": 4177920
+        },
+        {
+          "argument_offset": 24,
+          "allocation_id": 7,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 40,
+          "allocation_id": 7,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 64,
+          "allocation_id": 9,
+          "allocation_offset": 3327360
+        }
+      ]
+    },
+    {
+      "entry": "dltss_pwin_dec0_layer",
+      "directory": "pwin/pwin-11",
+      "extent": [
+        960,
+        544
+      ],
+      "grid": [
+        121,
+        69,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ],
+      "relocations": [
+        {
+          "argument_offset": 8,
+          "allocation_id": 7,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 16,
+          "allocation_id": 8,
+          "allocation_offset": 163200
+        },
+        {
+          "argument_offset": 24,
+          "allocation_id": 6,
+          "allocation_offset": 0
+        },
+        {
+          "argument_offset": 40,
+          "allocation_id": 7,
+          "allocation_offset": 16711680
+        },
+        {
+          "argument_offset": 64,
+          "allocation_id": 9,
+          "allocation_offset": 3476352
+        }
+      ]
+    }
+  ],
+  "files": {
+    "pwin/enc0/replay-config.bin": {
+      "bytes": 296,
+      "sha256": "500c253c394ae905c1f80f051d69c19a41f3cfd57c84b769fdbf546d21aa8fdb"
+    },
+    "pwin/enc0/arguments-template.bin": {
+      "bytes": 176,
+      "sha256": "ebb91d3bac63252f96a8708a2ccfff857db1277b4a64df5837e8deaf1f780149"
+    },
+    "pwin/pwin-02/replay-config.bin": {
+      "bytes": 296,
+      "sha256": "e744d13bbf3089b8a3fc53a241dbff01d908842ec47f65ee8e35e4f89b1fd2e2"
+    },
+    "pwin/pwin-02/arguments-template.bin": {
+      "bytes": 176,
+      "sha256": "21c35cca639320abde4259e78730f43ccb58e691bccd9698598edb3a8607c4f2"
+    },
+    "pwin/pwin-03/replay-config.bin": {
+      "bytes": 296,
+      "sha256": "877704dbddc24d92ae20774c564b968f16d67be6ca6a1fd8ef80008c13b3793c"
+    },
+    "pwin/pwin-03/arguments-template.bin": {
+      "bytes": 176,
+      "sha256": "e7fe5a59dcdf8ef133ab9276e059566ac6d5191bc0768a54df351e7985a58731"
+    },
+    "pwin/pwin-04/replay-config.bin": {
+      "bytes": 296,
+      "sha256": "5876905f50deb53d99ecad020056970156e664dea95b507e698a436ac1c91f4c"
+    },
+    "pwin/pwin-04/arguments-template.bin": {
+      "bytes": 176,
+      "sha256": "4bdfa6b3466afe1a764001a3b8fa584cdce9aff216665bd3df9470854b4780a7"
+    },
+    "pwin/pwin-05/replay-config.bin": {
+      "bytes": 296,
+      "sha256": "4211b5b12b623ea1ae652f047cb970255f173feca55112d5fc945baf0232c4b8"
+    },
+    "pwin/pwin-05/arguments-template.bin": {
+      "bytes": 176,
+      "sha256": "9190f7251dfd6b447bf5771ed8839b61e7bed9ef7e562de8a7b9ea5c5295edbc"
+    },
+    "pwin/pwin-06/replay-config.bin": {
+      "bytes": 296,
+      "sha256": "e298a29c77f065cf91aa421994c462e5ca367dbd611e11528676474ca19ec672"
+    },
+    "pwin/pwin-06/arguments-template.bin": {
+      "bytes": 176,
+      "sha256": "60ee408a72d4064ff545d3fa53adc71b8c302d01bc10a71c7f37d18315632904"
+    },
+    "pwin/pwin-07/replay-config.bin": {
+      "bytes": 296,
+      "sha256": "3cbd3f478fbb04d18fb6ab726e33422abd9b2f9c07dc46a2d9e350d2d812261e"
+    },
+    "pwin/pwin-07/arguments-template.bin": {
+      "bytes": 176,
+      "sha256": "9190f7251dfd6b447bf5771ed8839b61e7bed9ef7e562de8a7b9ea5c5295edbc"
+    },
+    "pwin/pwin-08/replay-config.bin": {
+      "bytes": 296,
+      "sha256": "2688d1f38eca3413824c5dee96e7104c23a85253242144c84516c7cfa31ba40d"
+    },
+    "pwin/pwin-08/arguments-template.bin": {
+      "bytes": 176,
+      "sha256": "4bdfa6b3466afe1a764001a3b8fa584cdce9aff216665bd3df9470854b4780a7"
+    },
+    "pwin/pwin-09/replay-config.bin": {
+      "bytes": 296,
+      "sha256": "ed4ba1b23d2c5ada21eb7b70c7bd726cc74b2ff90b6b5226b5bf23e5d4394134"
+    },
+    "pwin/pwin-09/arguments-template.bin": {
+      "bytes": 176,
+      "sha256": "e7fe5a59dcdf8ef133ab9276e059566ac6d5191bc0768a54df351e7985a58731"
+    },
+    "pwin/pwin-10/replay-config.bin": {
+      "bytes": 296,
+      "sha256": "94f1f9cc3c9ef808d45a31202429435d4ecab815cd795983d1d213e639c4f389"
+    },
+    "pwin/pwin-10/arguments-template.bin": {
+      "bytes": 176,
+      "sha256": "21c35cca639320abde4259e78730f43ccb58e691bccd9698598edb3a8607c4f2"
+    },
+    "pwin/pwin-11/replay-config.bin": {
+      "bytes": 296,
+      "sha256": "041062589887f35c6b1790b7fc480253c95dc7b42b26ed74e209399822f64811"
+    },
+    "pwin/pwin-11/arguments-template.bin": {
+      "bytes": 176,
+      "sha256": "ebb91d3bac63252f96a8708a2ccfff857db1277b4a64df5837e8deaf1f780149"
+    },
+    "abi/hiluma-input-reset-template.bin": {
+      "bytes": 248,
+      "sha256": "eff436c1abf2e04281f68d86ae2d96dc25073025cb078edb8b7dfb0c780b9904"
+    },
+    "abi/hiluma-output-reset-template.bin": {
+      "bytes": 328,
+      "sha256": "415707a3d40f5e57d4c59d519dc2a5c6b304c595a646a7aea8cc80e453d00d48"
+    },
+    "abi/exposure-reset-template.bin": {
+      "bytes": 16,
+      "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+name: Release
+
+# Every push to main builds Seis.app, packages it as Seis.dmg and publishes a GitHub release.
+# Version: <major.minor from Support/Info.plist>.<run number>, e.g. v0.1.7.
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "**.md"
+      - "LICENSE"
+      - "assets/screenshot.jpg"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: xcode-27
+    steps:
+      - uses: actions/checkout@v4
+
+      # Runtimes and weights live in Git LFS. Cache the LFS store so each release does not
+      # re-download them and use up the LFS bandwidth quota.
+      - name: List LFS objects
+        run: git lfs ls-files --long | cut -d ' ' -f1 | sort > .lfs-assets-id
+
+      - name: Restore LFS cache
+        uses: actions/cache@v4
+        with:
+          path: .git/lfs
+          key: lfs-${{ hashFiles('.lfs-assets-id') }}
+          restore-keys: lfs-
+
+      - name: Pull LFS objects
+        run: git lfs pull
+
+      - name: Set version
+        id: version
+        run: |
+          base=$(/usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" Support/Info.plist)
+          version="$(echo "$base" | cut -d. -f1-2).${{ github.run_number }}"
+          /usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString $version" Support/Info.plist
+          /usr/libexec/PlistBuddy -c "Set :CFBundleVersion ${{ github.run_number }}" Support/Info.plist
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+      - name: Build app
+        run: SEIS_BUNDLE_RUNTIMES=1 ./scripts/build-app.sh
+
+      - name: Build DMG
+        run: ./scripts/make-dmg.sh
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          gh release create "v$VERSION" build/Seis.dmg \
+            --title "Seis $VERSION" \
+            --target "$GITHUB_SHA" \
+            --generate-notes

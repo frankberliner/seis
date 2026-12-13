@@ -1,0 +1,6 @@
+Vendor/Runtimes/**/*.safetensors filter=lfs diff=lfs merge=lfs -text
+Vendor/Runtimes/**/*.metallib filter=lfs diff=lfs merge=lfs -text
+Vendor/Runtimes/**/*.dylib filter=lfs diff=lfs merge=lfs -text
+Vendor/Runtimes/**/*.bin filter=lfs diff=lfs merge=lfs -text
+Vendor/Runtimes/**/mlxdlss filter=lfs diff=lfs merge=lfs -text
+Vendor/Runtimes/**/vfg-stream filter=lfs diff=lfs merge=lfs -text

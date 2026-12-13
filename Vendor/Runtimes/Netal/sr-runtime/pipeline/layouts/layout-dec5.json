@@ -1,0 +1,112 @@
+{
+ "Wqkv": {
+  "offset": 0,
+  "k": 160,
+  "n": 768,
+  "dtype": "half"
+ },
+ "Bpos0": {
+  "offset": 245760,
+  "k": 64,
+  "n": 64,
+  "dtype": "half"
+ },
+ "Bpos1": {
+  "offset": 253952,
+  "k": 64,
+  "n": 64,
+  "dtype": "half"
+ },
+ "Bpos2": {
+  "offset": 262144,
+  "k": 64,
+  "n": 64,
+  "dtype": "half"
+ },
+ "Bpos3": {
+  "offset": 270336,
+  "k": 64,
+  "n": 64,
+  "dtype": "half"
+ },
+ "Bpos4": {
+  "offset": 278528,
+  "k": 64,
+  "n": 64,
+  "dtype": "half"
+ },
+ "Bpos5": {
+  "offset": 286720,
+  "k": 64,
+  "n": 64,
+  "dtype": "half"
+ },
+ "Bpos6": {
+  "offset": 294912,
+  "k": 64,
+  "n": 64,
+  "dtype": "half"
+ },
+ "Bpos7": {
+  "offset": 303104,
+  "k": 64,
+  "n": 64,
+  "dtype": "half"
+ },
+ "Wo": {
+  "offset": 311296,
+  "k": 256,
+  "n": 160,
+  "dtype": "half"
+ },
+ "We": {
+  "offset": 393216,
+  "k": 160,
+  "n": 640,
+  "dtype": "half"
+ },
+ "Wc": {
+  "offset": 598016,
+  "k": 640,
+  "n": 160,
+  "dtype": "half"
+ },
+ "Cbo": {
+  "offset": 802816,
+  "n": 160,
+  "rows": 16,
+  "dtype": "float"
+ },
+ "Cbe": {
+  "offset": 813056,
+  "n": 640,
+  "rows": 16,
+  "dtype": "float"
+ },
+ "C0z": {
+  "offset": 854016,
+  "n": 768,
+  "rows": 16,
+  "dtype": "float"
+ },
+ "G1": {
+  "offset": 903168,
+  "n": 160,
+  "dtype": "half"
+ },
+ "S1": {
+  "offset": 903488,
+  "n": 160,
+  "dtype": "half"
+ },
+ "Bc": {
+  "offset": 903808,
+  "n": 160,
+  "dtype": "half"
+ },
+ "Zero160": {
+  "offset": 904128,
+  "n": 160,
+  "dtype": "half"
+ }
+}

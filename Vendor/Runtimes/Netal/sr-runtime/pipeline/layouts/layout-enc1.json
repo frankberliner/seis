@@ -1,0 +1,88 @@
+{
+ "W1": {
+  "offset": 0,
+  "k": 64,
+  "n": 64,
+  "dtype": "half"
+ },
+ "M1a": {
+  "offset": 8192,
+  "k": 64,
+  "n": 64,
+  "dtype": "half"
+ },
+ "M1b": {
+  "offset": 16384,
+  "k": 64,
+  "n": 64,
+  "dtype": "half"
+ },
+ "W2": {
+  "offset": 24576,
+  "k": 64,
+  "n": 64,
+  "dtype": "half"
+ },
+ "We": {
+  "offset": 32768,
+  "k": 64,
+  "n": 256,
+  "dtype": "half"
+ },
+ "Wc": {
+  "offset": 65536,
+  "k": 256,
+  "n": 64,
+  "dtype": "half"
+ },
+ "W5": {
+  "offset": 98304,
+  "k": 256,
+  "n": 64,
+  "dtype": "half"
+ },
+ "C2": {
+  "offset": 131072,
+  "n": 64,
+  "rows": 16,
+  "dtype": "float"
+ },
+ "Ce": {
+  "offset": 135168,
+  "n": 256,
+  "rows": 16,
+  "dtype": "float"
+ },
+ "C5": {
+  "offset": 151552,
+  "n": 64,
+  "rows": 16,
+  "dtype": "float"
+ },
+ "C0z": {
+  "offset": 155648,
+  "n": 64,
+  "rows": 16,
+  "dtype": "float"
+ },
+ "G1": {
+  "offset": 159744,
+  "n": 64,
+  "dtype": "half"
+ },
+ "S1": {
+  "offset": 159872,
+  "n": 64,
+  "dtype": "half"
+ },
+ "Bc": {
+  "offset": 160000,
+  "n": 64,
+  "dtype": "half"
+ },
+ "Zero64": {
+  "offset": 160128,
+  "n": 64,
+  "dtype": "half"
+ }
+}

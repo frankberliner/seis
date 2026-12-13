@@ -1,0 +1,33 @@
+{
+  "schema": "fsr412_lite_release_v1",
+  "model": "FSR 4.1.2 INT8 Lite",
+  "provider_sha256": "80e761f7c8c0ec8ead7b321df01911baaf917defae51388d29eaecb1d6bc58bd",
+  "initializers": {
+    "initializers-lite.bin": "4b9898da719dc2dca5dc45fd71dec5f80bdb9886a580fe3038af59efe637d55e",
+    "initializers-lite-ultraperformance.bin": "4c57292d9963e82dec86134060eef0c2b66214cd1a31a9e9bc73739b5fe2d1d7"
+  },
+  "shader_count": 170,
+  "provenance": "Static import; the Windows provider is not bundled or executed.",
+  "optional_profiles": {
+    "int8-lite-lossy": {
+      "required_inputs": [
+        "build/fsr412_lossy/initializers-lite-lossy.bin",
+        "build/fsr412_lossy/import.json"
+      ],
+      "weights_included": false,
+      "fetch_command": "make lite-lossy-weights",
+      "experimental": false,
+      "panel_selectable": true
+    },
+    "int8-lite-lossy-tiled": {
+      "required_inputs": [
+        "build/fsr412_lossy/initializers-lite-lossy.bin",
+        "build/fsr412_lossy/import.json"
+      ],
+      "weights_included": false,
+      "fetch_command": "make lite-lossy-weights",
+      "experimental": true,
+      "panel_selectable": false
+    }
+  }
+}

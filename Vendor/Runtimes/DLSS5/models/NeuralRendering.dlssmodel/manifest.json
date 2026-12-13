@@ -1,0 +1,5280 @@
+{
+  "architecture": "mlxdlss.neural-rendering-transformer.v1",
+  "identifier": "org.mlxdlss.external.neural-rendering-transformer",
+  "inputs": [
+    {
+      "dataType": "float32",
+      "layout": "nhwc",
+      "name": "color",
+      "shape": [
+        1,
+        "height",
+        "width",
+        16
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "dataType": "float32",
+      "layout": "nhwc",
+      "name": "color",
+      "shape": [
+        1,
+        "height",
+        "width",
+        4
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "state": {
+    "kind": "stateless"
+  },
+  "weights": {
+    "file": "weights.safetensors",
+    "sha256": "5a2c60e7724ffb75f8a053479f0910182128509be7f040915ff25734c270ca93",
+    "tensors": [
+      {
+        "dataType": "float16",
+        "name": "block0.layer0.attn_bias",
+        "shape": [
+          1,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block0.layer0.attn_cos_skip",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block0.layer0.attn_scale",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block0.layer0.ffn_cos_skip",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block0.layer0.input_adapter_weight",
+        "shape": [
+          16,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block0.layer0.projection_weight",
+        "shape": [
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block0.layer0.qkv_weight",
+        "shape": [
+          32,
+          96
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block0.layer0.weight1",
+        "shape": [
+          32,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block0.layer0.weight2",
+        "shape": [
+          128,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block1.layer0.attn_bias",
+        "shape": [
+          1,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block1.layer0.attn_cos_skip",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block1.layer0.attn_scale",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block1.layer0.ffn_cos_skip",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block1.layer0.projection_weight",
+        "shape": [
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block1.layer0.qkv_weight",
+        "shape": [
+          32,
+          96
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block1.layer0.weight1",
+        "shape": [
+          32,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block1.layer0.weight2",
+        "shape": [
+          128,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block10.layer0.attn_bias",
+        "shape": [
+          4,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block10.layer0.attn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block10.layer0.attn_scale",
+        "shape": [
+          4
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block10.layer0.ffn_branch_projection_weight",
+        "shape": [
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block10.layer0.ffn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block10.layer0.ffn_expand_weight",
+        "shape": [
+          4,
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block10.layer0.ffn_output_projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block10.layer0.projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block10.layer0.qkv_weight",
+        "shape": [
+          128,
+          384
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block11.layer0.attn_bias",
+        "shape": [
+          4,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block11.layer0.attn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block11.layer0.attn_scale",
+        "shape": [
+          4
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block11.layer0.ffn_branch_projection_weight",
+        "shape": [
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block11.layer0.ffn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block11.layer0.ffn_expand_weight",
+        "shape": [
+          4,
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block11.layer0.ffn_output_projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block11.layer0.projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block11.layer0.qkv_weight",
+        "shape": [
+          128,
+          384
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block12.layer0.attn_bias",
+        "shape": [
+          4,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block12.layer0.attn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block12.layer0.attn_scale",
+        "shape": [
+          4
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block12.layer0.ffn_branch_projection_weight",
+        "shape": [
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block12.layer0.ffn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block12.layer0.ffn_expand_weight",
+        "shape": [
+          4,
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block12.layer0.ffn_output_projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block12.layer0.projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block12.layer0.qkv_weight",
+        "shape": [
+          128,
+          384
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block13.layer0.attn_bias",
+        "shape": [
+          4,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block13.layer0.attn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block13.layer0.attn_scale",
+        "shape": [
+          4
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block13.layer0.ffn_branch_projection_weight",
+        "shape": [
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block13.layer0.ffn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block13.layer0.ffn_expand_weight",
+        "shape": [
+          4,
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block13.layer0.ffn_output_projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block13.layer0.projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block13.layer0.qkv_weight",
+        "shape": [
+          128,
+          384
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block14.layer0.attn_bias",
+        "shape": [
+          4,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block14.layer0.attn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block14.layer0.attn_scale",
+        "shape": [
+          4
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block14.layer0.ffn_branch_projection_weight",
+        "shape": [
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block14.layer0.ffn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block14.layer0.ffn_expand_weight",
+        "shape": [
+          4,
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block14.layer0.ffn_output_projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block14.layer0.projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block14.layer0.qkv_weight",
+        "shape": [
+          128,
+          384
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block14.layer0.weight0",
+        "shape": [
+          128,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block15.layer0.attn_bias",
+        "shape": [
+          8,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block15.layer0.attn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block15.layer0.attn_scale",
+        "shape": [
+          8
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block15.layer0.ffn_branch_projection_weight",
+        "shape": [
+          8,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block15.layer0.ffn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block15.layer0.ffn_expand_weight",
+        "shape": [
+          8,
+          4,
+          8,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block15.layer0.ffn_output_projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block15.layer0.projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block15.layer0.qkv_weight",
+        "shape": [
+          256,
+          768
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block16.layer0.attn_bias",
+        "shape": [
+          8,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block16.layer0.attn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block16.layer0.attn_scale",
+        "shape": [
+          8
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block16.layer0.ffn_branch_projection_weight",
+        "shape": [
+          8,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block16.layer0.ffn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block16.layer0.ffn_expand_weight",
+        "shape": [
+          8,
+          4,
+          8,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block16.layer0.ffn_output_projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block16.layer0.projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block16.layer0.qkv_weight",
+        "shape": [
+          256,
+          768
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block17.layer0.attn_bias",
+        "shape": [
+          8,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block17.layer0.attn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block17.layer0.attn_scale",
+        "shape": [
+          8
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block17.layer0.ffn_branch_projection_weight",
+        "shape": [
+          8,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block17.layer0.ffn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block17.layer0.ffn_expand_weight",
+        "shape": [
+          8,
+          4,
+          8,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block17.layer0.ffn_output_projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block17.layer0.projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block17.layer0.qkv_weight",
+        "shape": [
+          256,
+          768
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block18.layer0.attn_bias",
+        "shape": [
+          8,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block18.layer0.attn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block18.layer0.attn_scale",
+        "shape": [
+          8
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block18.layer0.ffn_branch_projection_weight",
+        "shape": [
+          8,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block18.layer0.ffn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block18.layer0.ffn_expand_weight",
+        "shape": [
+          8,
+          4,
+          8,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block18.layer0.ffn_output_projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block18.layer0.projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block18.layer0.qkv_weight",
+        "shape": [
+          256,
+          768
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block19.layer0.attn_bias",
+        "shape": [
+          8,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block19.layer0.attn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block19.layer0.attn_scale",
+        "shape": [
+          8
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block19.layer0.ffn_branch_projection_weight",
+        "shape": [
+          8,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block19.layer0.ffn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block19.layer0.ffn_expand_weight",
+        "shape": [
+          8,
+          4,
+          8,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block19.layer0.ffn_output_projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block19.layer0.projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block19.layer0.qkv_weight",
+        "shape": [
+          256,
+          768
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block2.layer0.attn_bias",
+        "shape": [
+          1,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block2.layer0.attn_cos_skip",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block2.layer0.attn_scale",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block2.layer0.ffn_cos_skip",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block2.layer0.projection_weight",
+        "shape": [
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block2.layer0.qkv_weight",
+        "shape": [
+          32,
+          96
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block2.layer0.weight1",
+        "shape": [
+          32,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block2.layer0.weight2",
+        "shape": [
+          128,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block20.layer0.attn_bias",
+        "shape": [
+          8,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block20.layer0.attn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block20.layer0.attn_scale",
+        "shape": [
+          8
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block20.layer0.ffn_branch_projection_weight",
+        "shape": [
+          8,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block20.layer0.ffn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block20.layer0.ffn_expand_weight",
+        "shape": [
+          8,
+          4,
+          8,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block20.layer0.ffn_output_projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block20.layer0.projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block20.layer0.qkv_weight",
+        "shape": [
+          256,
+          768
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block21.layer0.attn_bias",
+        "shape": [
+          8,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block21.layer0.attn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block21.layer0.attn_scale",
+        "shape": [
+          8
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block21.layer0.ffn_branch_projection_weight",
+        "shape": [
+          8,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block21.layer0.ffn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block21.layer0.ffn_expand_weight",
+        "shape": [
+          8,
+          4,
+          8,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block21.layer0.ffn_output_projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block21.layer0.projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block21.layer0.qkv_weight",
+        "shape": [
+          256,
+          768
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block22.layer0.attn_bias",
+        "shape": [
+          8,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block22.layer0.attn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block22.layer0.attn_scale",
+        "shape": [
+          8
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block22.layer0.ffn_branch_projection_weight",
+        "shape": [
+          8,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block22.layer0.ffn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block22.layer0.ffn_expand_weight",
+        "shape": [
+          8,
+          4,
+          8,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block22.layer0.ffn_output_projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block22.layer0.projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block22.layer0.qkv_weight",
+        "shape": [
+          256,
+          768
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block22.layer0.weight0",
+        "shape": [
+          256,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block23.layer0.first_projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block23.layer0.group_expand_weight",
+        "shape": [
+          8,
+          64,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block23.layer0.group_project_weight",
+        "shape": [
+          8,
+          256,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block23.layer1.ffn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block23.layer1.weight3",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block23.layer2.attn_bias",
+        "shape": [
+          16,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block23.layer2.attn_scale",
+        "shape": [
+          16
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block23.layer2.qkv_weight",
+        "shape": [
+          512,
+          1536
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block23.layer3.attn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block23.layer3.projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block24.layer0.first_projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block24.layer0.group_expand_weight",
+        "shape": [
+          8,
+          64,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block24.layer0.group_project_weight",
+        "shape": [
+          8,
+          256,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block24.layer1.ffn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block24.layer1.weight3",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block24.layer2.attn_bias",
+        "shape": [
+          16,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block24.layer2.attn_scale",
+        "shape": [
+          16
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block24.layer2.qkv_weight",
+        "shape": [
+          512,
+          1536
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block24.layer3.attn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block24.layer3.projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block25.layer0.first_projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block25.layer0.group_expand_weight",
+        "shape": [
+          8,
+          64,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block25.layer0.group_project_weight",
+        "shape": [
+          8,
+          256,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block25.layer1.ffn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block25.layer1.weight3",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block25.layer2.attn_bias",
+        "shape": [
+          16,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block25.layer2.attn_scale",
+        "shape": [
+          16
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block25.layer2.qkv_weight",
+        "shape": [
+          512,
+          1536
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block25.layer3.attn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block25.layer3.projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block26.layer0.first_projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block26.layer0.group_expand_weight",
+        "shape": [
+          8,
+          64,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block26.layer0.group_project_weight",
+        "shape": [
+          8,
+          256,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block26.layer1.ffn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block26.layer1.weight3",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block26.layer2.attn_bias",
+        "shape": [
+          16,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block26.layer2.attn_scale",
+        "shape": [
+          16
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block26.layer2.qkv_weight",
+        "shape": [
+          512,
+          1536
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block26.layer3.attn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block26.layer3.projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block27.layer0.first_projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block27.layer0.group_expand_weight",
+        "shape": [
+          8,
+          64,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block27.layer0.group_project_weight",
+        "shape": [
+          8,
+          256,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block27.layer1.ffn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block27.layer1.weight3",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block27.layer2.attn_bias",
+        "shape": [
+          16,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block27.layer2.attn_scale",
+        "shape": [
+          16
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block27.layer2.qkv_weight",
+        "shape": [
+          512,
+          1536
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block27.layer3.attn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block27.layer3.projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block28.layer0.first_projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block28.layer0.group_expand_weight",
+        "shape": [
+          8,
+          64,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block28.layer0.group_project_weight",
+        "shape": [
+          8,
+          256,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block28.layer1.ffn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block28.layer1.weight3",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block28.layer2.attn_bias",
+        "shape": [
+          16,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block28.layer2.attn_scale",
+        "shape": [
+          16
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block28.layer2.qkv_weight",
+        "shape": [
+          512,
+          1536
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block28.layer3.attn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block28.layer3.projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block29.layer0.first_projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block29.layer0.group_expand_weight",
+        "shape": [
+          8,
+          64,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block29.layer0.group_project_weight",
+        "shape": [
+          8,
+          256,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block29.layer1.ffn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block29.layer1.weight3",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block29.layer2.attn_bias",
+        "shape": [
+          16,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block29.layer2.attn_scale",
+        "shape": [
+          16
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block29.layer2.qkv_weight",
+        "shape": [
+          512,
+          1536
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block29.layer3.attn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block29.layer3.projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block3.layer0.attn_bias",
+        "shape": [
+          1,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block3.layer0.attn_cos_skip",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block3.layer0.attn_scale",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block3.layer0.ffn_cos_skip",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block3.layer0.projection_weight",
+        "shape": [
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block3.layer0.qkv_weight",
+        "shape": [
+          32,
+          96
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block3.layer0.weight1",
+        "shape": [
+          32,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block3.layer0.weight2",
+        "shape": [
+          128,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block30.layer0.first_projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block30.layer0.group_expand_weight",
+        "shape": [
+          8,
+          64,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block30.layer0.group_project_weight",
+        "shape": [
+          8,
+          256,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block30.layer1.ffn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block30.layer1.weight3",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block30.layer2.attn_bias",
+        "shape": [
+          16,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block30.layer2.attn_scale",
+        "shape": [
+          16
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block30.layer2.qkv_weight",
+        "shape": [
+          512,
+          1536
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block30.layer3.attn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block30.layer3.projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block30.layer4.weight",
+        "shape": [
+          512,
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block31.layer0.weight",
+        "shape": [
+          1024,
+          4096
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block31.layer1.ffn_cos_skip",
+        "shape": [
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block31.layer1.weight",
+        "shape": [
+          4096,
+          1024
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block31.layer2.attn_scale",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block31.layer2.qkv_weight",
+        "shape": [
+          1024,
+          3072
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block31.layer3.attention_scalar",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block31.layer4.attn_cos_skip",
+        "shape": [
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block31.layer4.projection_weight",
+        "shape": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block32.layer0.weight",
+        "shape": [
+          1024,
+          4096
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block32.layer1.ffn_cos_skip",
+        "shape": [
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block32.layer1.weight",
+        "shape": [
+          4096,
+          1024
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block32.layer2.attn_scale",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block32.layer2.qkv_weight",
+        "shape": [
+          1024,
+          3072
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block32.layer3.attention_scalar",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block32.layer4.attn_cos_skip",
+        "shape": [
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block32.layer4.projection_weight",
+        "shape": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block33.layer0.weight",
+        "shape": [
+          1024,
+          4096
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block33.layer1.ffn_cos_skip",
+        "shape": [
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block33.layer1.weight",
+        "shape": [
+          4096,
+          1024
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block33.layer2.attn_scale",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block33.layer2.qkv_weight",
+        "shape": [
+          1024,
+          3072
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block33.layer3.attention_scalar",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block33.layer4.attn_cos_skip",
+        "shape": [
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block33.layer4.projection_weight",
+        "shape": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block34.layer0.weight",
+        "shape": [
+          1024,
+          4096
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block34.layer1.ffn_cos_skip",
+        "shape": [
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block34.layer1.weight",
+        "shape": [
+          4096,
+          1024
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block34.layer2.attn_scale",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block34.layer2.qkv_weight",
+        "shape": [
+          1024,
+          3072
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block34.layer3.attention_scalar",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block34.layer4.attn_cos_skip",
+        "shape": [
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block34.layer4.projection_weight",
+        "shape": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block35.layer0.weight",
+        "shape": [
+          1024,
+          4096
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block35.layer1.ffn_cos_skip",
+        "shape": [
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block35.layer1.weight",
+        "shape": [
+          4096,
+          1024
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block35.layer2.attn_scale",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block35.layer2.qkv_weight",
+        "shape": [
+          1024,
+          3072
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block35.layer3.attention_scalar",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block35.layer4.attn_cos_skip",
+        "shape": [
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block35.layer4.projection_weight",
+        "shape": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block36.layer0.weight",
+        "shape": [
+          1024,
+          4096
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block36.layer1.ffn_cos_skip",
+        "shape": [
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block36.layer1.weight",
+        "shape": [
+          4096,
+          1024
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block36.layer2.attn_scale",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block36.layer2.qkv_weight",
+        "shape": [
+          1024,
+          3072
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block36.layer3.attention_scalar",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block36.layer4.attn_cos_skip",
+        "shape": [
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block36.layer4.projection_weight",
+        "shape": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block37.layer0.weight",
+        "shape": [
+          1024,
+          4096
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block37.layer1.ffn_cos_skip",
+        "shape": [
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block37.layer1.weight",
+        "shape": [
+          4096,
+          1024
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block37.layer2.attn_scale",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block37.layer2.qkv_weight",
+        "shape": [
+          1024,
+          3072
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block37.layer3.attention_scalar",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block37.layer4.attn_cos_skip",
+        "shape": [
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block37.layer4.projection_weight",
+        "shape": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block38.layer0.weight",
+        "shape": [
+          1024,
+          4096
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block38.layer1.ffn_cos_skip",
+        "shape": [
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block38.layer1.weight",
+        "shape": [
+          4096,
+          1024
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block38.layer2.attn_scale",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block38.layer2.qkv_weight",
+        "shape": [
+          1024,
+          3072
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block38.layer3.attention_scalar",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block38.layer4.attn_cos_skip",
+        "shape": [
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block38.layer4.projection_weight",
+        "shape": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block39.layer0.conv_weight",
+        "shape": [
+          1024,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block39.layer0.inp_upsample_sin",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block4.layer0.attn_bias",
+        "shape": [
+          1,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block4.layer0.attn_cos_skip",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block4.layer0.attn_scale",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block4.layer0.ffn_cos_skip",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block4.layer0.projection_weight",
+        "shape": [
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block4.layer0.qkv_weight",
+        "shape": [
+          32,
+          96
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block4.layer0.weight0",
+        "shape": [
+          32,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block4.layer0.weight1",
+        "shape": [
+          32,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block4.layer0.weight2",
+        "shape": [
+          128,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block40.layer0.first_projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block40.layer0.group_expand_weight",
+        "shape": [
+          8,
+          64,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block40.layer0.group_project_weight",
+        "shape": [
+          8,
+          256,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block40.layer1.ffn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block40.layer1.weight3",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block40.layer2.attn_bias",
+        "shape": [
+          16,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block40.layer2.attn_scale",
+        "shape": [
+          16
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block40.layer2.qkv_weight",
+        "shape": [
+          512,
+          1536
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block40.layer3.attn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block40.layer3.projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block41.layer0.first_projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block41.layer0.group_expand_weight",
+        "shape": [
+          8,
+          64,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block41.layer0.group_project_weight",
+        "shape": [
+          8,
+          256,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block41.layer1.ffn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block41.layer1.weight3",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block41.layer2.attn_bias",
+        "shape": [
+          16,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block41.layer2.attn_scale",
+        "shape": [
+          16
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block41.layer2.qkv_weight",
+        "shape": [
+          512,
+          1536
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block41.layer3.attn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block41.layer3.projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block42.layer0.first_projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block42.layer0.group_expand_weight",
+        "shape": [
+          8,
+          64,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block42.layer0.group_project_weight",
+        "shape": [
+          8,
+          256,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block42.layer1.ffn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block42.layer1.weight3",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block42.layer2.attn_bias",
+        "shape": [
+          16,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block42.layer2.attn_scale",
+        "shape": [
+          16
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block42.layer2.qkv_weight",
+        "shape": [
+          512,
+          1536
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block42.layer3.attn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block42.layer3.projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block43.layer0.first_projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block43.layer0.group_expand_weight",
+        "shape": [
+          8,
+          64,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block43.layer0.group_project_weight",
+        "shape": [
+          8,
+          256,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block43.layer1.ffn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block43.layer1.weight3",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block43.layer2.attn_bias",
+        "shape": [
+          16,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block43.layer2.attn_scale",
+        "shape": [
+          16
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block43.layer2.qkv_weight",
+        "shape": [
+          512,
+          1536
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block43.layer3.attn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block43.layer3.projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block44.layer0.first_projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block44.layer0.group_expand_weight",
+        "shape": [
+          8,
+          64,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block44.layer0.group_project_weight",
+        "shape": [
+          8,
+          256,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block44.layer1.ffn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block44.layer1.weight3",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block44.layer2.attn_bias",
+        "shape": [
+          16,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block44.layer2.attn_scale",
+        "shape": [
+          16
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block44.layer2.qkv_weight",
+        "shape": [
+          512,
+          1536
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block44.layer3.attn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block44.layer3.projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block45.layer0.first_projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block45.layer0.group_expand_weight",
+        "shape": [
+          8,
+          64,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block45.layer0.group_project_weight",
+        "shape": [
+          8,
+          256,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block45.layer1.ffn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block45.layer1.weight3",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block45.layer2.attn_bias",
+        "shape": [
+          16,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block45.layer2.attn_scale",
+        "shape": [
+          16
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block45.layer2.qkv_weight",
+        "shape": [
+          512,
+          1536
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block45.layer3.attn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block45.layer3.projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block46.layer0.first_projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block46.layer0.group_expand_weight",
+        "shape": [
+          8,
+          64,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block46.layer0.group_project_weight",
+        "shape": [
+          8,
+          256,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block46.layer1.ffn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block46.layer1.weight3",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block46.layer2.attn_bias",
+        "shape": [
+          16,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block46.layer2.attn_scale",
+        "shape": [
+          16
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block46.layer2.qkv_weight",
+        "shape": [
+          512,
+          1536
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block46.layer3.attn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block46.layer3.projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block47.layer0.first_projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block47.layer0.group_expand_weight",
+        "shape": [
+          8,
+          64,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block47.layer0.group_project_weight",
+        "shape": [
+          8,
+          256,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block47.layer1.ffn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block47.layer1.weight3",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block47.layer2.attn_bias",
+        "shape": [
+          16,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block47.layer2.attn_scale",
+        "shape": [
+          16
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block47.layer2.qkv_weight",
+        "shape": [
+          512,
+          1536
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block47.layer3.attn_cos_skip",
+        "shape": [
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block47.layer3.projection_weight",
+        "shape": [
+          512,
+          512
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block48.layer0.attn_bias",
+        "shape": [
+          8,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block48.layer0.attn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block48.layer0.attn_scale",
+        "shape": [
+          8
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block48.layer0.ffn_branch_projection_weight",
+        "shape": [
+          8,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block48.layer0.ffn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block48.layer0.ffn_expand_weight",
+        "shape": [
+          8,
+          4,
+          8,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block48.layer0.ffn_output_projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block48.layer0.projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block48.layer0.qkv_weight",
+        "shape": [
+          256,
+          768
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block48.layer0.sin",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block48.layer0.weight0",
+        "shape": [
+          512,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block49.layer0.attn_bias",
+        "shape": [
+          8,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block49.layer0.attn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block49.layer0.attn_scale",
+        "shape": [
+          8
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block49.layer0.ffn_branch_projection_weight",
+        "shape": [
+          8,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block49.layer0.ffn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block49.layer0.ffn_expand_weight",
+        "shape": [
+          8,
+          4,
+          8,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block49.layer0.ffn_output_projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block49.layer0.projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block49.layer0.qkv_weight",
+        "shape": [
+          256,
+          768
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block5.layer0.attn_bias",
+        "shape": [
+          2,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block5.layer0.attn_cos_skip",
+        "shape": [
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block5.layer0.attn_scale",
+        "shape": [
+          2
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block5.layer0.ffn_branch_projection_weight",
+        "shape": [
+          2,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block5.layer0.ffn_cos_skip",
+        "shape": [
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block5.layer0.ffn_expand_weight",
+        "shape": [
+          2,
+          4,
+          2,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block5.layer0.ffn_output_projection_weight",
+        "shape": [
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block5.layer0.projection_weight",
+        "shape": [
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block5.layer0.qkv_weight",
+        "shape": [
+          64,
+          192
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block50.layer0.attn_bias",
+        "shape": [
+          8,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block50.layer0.attn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block50.layer0.attn_scale",
+        "shape": [
+          8
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block50.layer0.ffn_branch_projection_weight",
+        "shape": [
+          8,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block50.layer0.ffn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block50.layer0.ffn_expand_weight",
+        "shape": [
+          8,
+          4,
+          8,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block50.layer0.ffn_output_projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block50.layer0.projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block50.layer0.qkv_weight",
+        "shape": [
+          256,
+          768
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block51.layer0.attn_bias",
+        "shape": [
+          8,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block51.layer0.attn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block51.layer0.attn_scale",
+        "shape": [
+          8
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block51.layer0.ffn_branch_projection_weight",
+        "shape": [
+          8,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block51.layer0.ffn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block51.layer0.ffn_expand_weight",
+        "shape": [
+          8,
+          4,
+          8,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block51.layer0.ffn_output_projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block51.layer0.projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block51.layer0.qkv_weight",
+        "shape": [
+          256,
+          768
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block52.layer0.attn_bias",
+        "shape": [
+          8,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block52.layer0.attn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block52.layer0.attn_scale",
+        "shape": [
+          8
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block52.layer0.ffn_branch_projection_weight",
+        "shape": [
+          8,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block52.layer0.ffn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block52.layer0.ffn_expand_weight",
+        "shape": [
+          8,
+          4,
+          8,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block52.layer0.ffn_output_projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block52.layer0.projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block52.layer0.qkv_weight",
+        "shape": [
+          256,
+          768
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block53.layer0.attn_bias",
+        "shape": [
+          8,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block53.layer0.attn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block53.layer0.attn_scale",
+        "shape": [
+          8
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block53.layer0.ffn_branch_projection_weight",
+        "shape": [
+          8,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block53.layer0.ffn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block53.layer0.ffn_expand_weight",
+        "shape": [
+          8,
+          4,
+          8,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block53.layer0.ffn_output_projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block53.layer0.projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block53.layer0.qkv_weight",
+        "shape": [
+          256,
+          768
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block54.layer0.attn_bias",
+        "shape": [
+          8,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block54.layer0.attn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block54.layer0.attn_scale",
+        "shape": [
+          8
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block54.layer0.ffn_branch_projection_weight",
+        "shape": [
+          8,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block54.layer0.ffn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block54.layer0.ffn_expand_weight",
+        "shape": [
+          8,
+          4,
+          8,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block54.layer0.ffn_output_projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block54.layer0.projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block54.layer0.qkv_weight",
+        "shape": [
+          256,
+          768
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block55.layer0.attn_bias",
+        "shape": [
+          8,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block55.layer0.attn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block55.layer0.attn_scale",
+        "shape": [
+          8
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block55.layer0.ffn_branch_projection_weight",
+        "shape": [
+          8,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block55.layer0.ffn_cos_skip",
+        "shape": [
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block55.layer0.ffn_expand_weight",
+        "shape": [
+          8,
+          4,
+          8,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block55.layer0.ffn_output_projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block55.layer0.projection_weight",
+        "shape": [
+          256,
+          256
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block55.layer0.qkv_weight",
+        "shape": [
+          256,
+          768
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block56.layer0.attn_bias",
+        "shape": [
+          4,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block56.layer0.attn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block56.layer0.attn_scale",
+        "shape": [
+          4
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block56.layer0.ffn_branch_projection_weight",
+        "shape": [
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block56.layer0.ffn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block56.layer0.ffn_expand_weight",
+        "shape": [
+          4,
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block56.layer0.ffn_output_projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block56.layer0.projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block56.layer0.qkv_weight",
+        "shape": [
+          128,
+          384
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block56.layer0.sin",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block56.layer0.weight0",
+        "shape": [
+          256,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block57.layer0.attn_bias",
+        "shape": [
+          4,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block57.layer0.attn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block57.layer0.attn_scale",
+        "shape": [
+          4
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block57.layer0.ffn_branch_projection_weight",
+        "shape": [
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block57.layer0.ffn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block57.layer0.ffn_expand_weight",
+        "shape": [
+          4,
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block57.layer0.ffn_output_projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block57.layer0.projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block57.layer0.qkv_weight",
+        "shape": [
+          128,
+          384
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block58.layer0.attn_bias",
+        "shape": [
+          4,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block58.layer0.attn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block58.layer0.attn_scale",
+        "shape": [
+          4
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block58.layer0.ffn_branch_projection_weight",
+        "shape": [
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block58.layer0.ffn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block58.layer0.ffn_expand_weight",
+        "shape": [
+          4,
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block58.layer0.ffn_output_projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block58.layer0.projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block58.layer0.qkv_weight",
+        "shape": [
+          128,
+          384
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block59.layer0.attn_bias",
+        "shape": [
+          4,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block59.layer0.attn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block59.layer0.attn_scale",
+        "shape": [
+          4
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block59.layer0.ffn_branch_projection_weight",
+        "shape": [
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block59.layer0.ffn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block59.layer0.ffn_expand_weight",
+        "shape": [
+          4,
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block59.layer0.ffn_output_projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block59.layer0.projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block59.layer0.qkv_weight",
+        "shape": [
+          128,
+          384
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block6.layer0.attn_bias",
+        "shape": [
+          2,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block6.layer0.attn_cos_skip",
+        "shape": [
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block6.layer0.attn_scale",
+        "shape": [
+          2
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block6.layer0.ffn_branch_projection_weight",
+        "shape": [
+          2,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block6.layer0.ffn_cos_skip",
+        "shape": [
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block6.layer0.ffn_expand_weight",
+        "shape": [
+          2,
+          4,
+          2,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block6.layer0.ffn_output_projection_weight",
+        "shape": [
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block6.layer0.projection_weight",
+        "shape": [
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block6.layer0.qkv_weight",
+        "shape": [
+          64,
+          192
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block60.layer0.attn_bias",
+        "shape": [
+          4,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block60.layer0.attn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block60.layer0.attn_scale",
+        "shape": [
+          4
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block60.layer0.ffn_branch_projection_weight",
+        "shape": [
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block60.layer0.ffn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block60.layer0.ffn_expand_weight",
+        "shape": [
+          4,
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block60.layer0.ffn_output_projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block60.layer0.projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block60.layer0.qkv_weight",
+        "shape": [
+          128,
+          384
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block61.layer0.attn_bias",
+        "shape": [
+          4,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block61.layer0.attn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block61.layer0.attn_scale",
+        "shape": [
+          4
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block61.layer0.ffn_branch_projection_weight",
+        "shape": [
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block61.layer0.ffn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block61.layer0.ffn_expand_weight",
+        "shape": [
+          4,
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block61.layer0.ffn_output_projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block61.layer0.projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block61.layer0.qkv_weight",
+        "shape": [
+          128,
+          384
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block62.layer0.attn_bias",
+        "shape": [
+          2,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block62.layer0.attn_cos_skip",
+        "shape": [
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block62.layer0.attn_scale",
+        "shape": [
+          2
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block62.layer0.ffn_branch_projection_weight",
+        "shape": [
+          2,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block62.layer0.ffn_cos_skip",
+        "shape": [
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block62.layer0.ffn_expand_weight",
+        "shape": [
+          2,
+          4,
+          2,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block62.layer0.ffn_output_projection_weight",
+        "shape": [
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block62.layer0.projection_weight",
+        "shape": [
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block62.layer0.qkv_weight",
+        "shape": [
+          64,
+          192
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block62.layer0.sin",
+        "shape": [
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block62.layer0.weight0",
+        "shape": [
+          128,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block63.layer0.attn_bias",
+        "shape": [
+          2,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block63.layer0.attn_cos_skip",
+        "shape": [
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block63.layer0.attn_scale",
+        "shape": [
+          2
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block63.layer0.ffn_branch_projection_weight",
+        "shape": [
+          2,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block63.layer0.ffn_cos_skip",
+        "shape": [
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block63.layer0.ffn_expand_weight",
+        "shape": [
+          2,
+          4,
+          2,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block63.layer0.ffn_output_projection_weight",
+        "shape": [
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block63.layer0.projection_weight",
+        "shape": [
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block63.layer0.qkv_weight",
+        "shape": [
+          64,
+          192
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block64.layer0.attn_bias",
+        "shape": [
+          2,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block64.layer0.attn_cos_skip",
+        "shape": [
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block64.layer0.attn_scale",
+        "shape": [
+          2
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block64.layer0.ffn_branch_projection_weight",
+        "shape": [
+          2,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block64.layer0.ffn_cos_skip",
+        "shape": [
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block64.layer0.ffn_expand_weight",
+        "shape": [
+          2,
+          4,
+          2,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block64.layer0.ffn_output_projection_weight",
+        "shape": [
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block64.layer0.projection_weight",
+        "shape": [
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block64.layer0.qkv_weight",
+        "shape": [
+          64,
+          192
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block65.layer0.attn_bias",
+        "shape": [
+          2,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block65.layer0.attn_cos_skip",
+        "shape": [
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block65.layer0.attn_scale",
+        "shape": [
+          2
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block65.layer0.ffn_branch_projection_weight",
+        "shape": [
+          2,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block65.layer0.ffn_cos_skip",
+        "shape": [
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block65.layer0.ffn_expand_weight",
+        "shape": [
+          2,
+          4,
+          2,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block65.layer0.ffn_output_projection_weight",
+        "shape": [
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block65.layer0.projection_weight",
+        "shape": [
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block65.layer0.qkv_weight",
+        "shape": [
+          64,
+          192
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block66.layer0.attn_bias",
+        "shape": [
+          1,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block66.layer0.attn_cos_skip",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block66.layer0.attn_scale",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block66.layer0.ffn_cos_skip",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block66.layer0.projection_weight",
+        "shape": [
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block66.layer0.qkv_weight",
+        "shape": [
+          32,
+          96
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block66.layer0.sin",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block66.layer0.weight0",
+        "shape": [
+          64,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block66.layer0.weight1",
+        "shape": [
+          32,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block66.layer0.weight2",
+        "shape": [
+          128,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block67.layer0.attn_bias",
+        "shape": [
+          1,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block67.layer0.attn_cos_skip",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block67.layer0.attn_scale",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block67.layer0.ffn_cos_skip",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block67.layer0.projection_weight",
+        "shape": [
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block67.layer0.qkv_weight",
+        "shape": [
+          32,
+          96
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block67.layer0.weight1",
+        "shape": [
+          32,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block67.layer0.weight2",
+        "shape": [
+          128,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block68.layer0.attn_bias",
+        "shape": [
+          1,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block68.layer0.attn_cos_skip",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block68.layer0.attn_scale",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block68.layer0.ffn_cos_skip",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block68.layer0.projection_weight",
+        "shape": [
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block68.layer0.qkv_weight",
+        "shape": [
+          32,
+          96
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block68.layer0.weight1",
+        "shape": [
+          32,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block68.layer0.weight2",
+        "shape": [
+          128,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block69.layer0.attn_bias",
+        "shape": [
+          1,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block69.layer0.attn_cos_skip",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block69.layer0.attn_scale",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block69.layer0.ffn_cos_skip",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block69.layer0.projection_weight",
+        "shape": [
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block69.layer0.qkv_weight",
+        "shape": [
+          32,
+          96
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block69.layer0.weight1",
+        "shape": [
+          32,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block69.layer0.weight2",
+        "shape": [
+          128,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block7.layer0.attn_bias",
+        "shape": [
+          2,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block7.layer0.attn_cos_skip",
+        "shape": [
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block7.layer0.attn_scale",
+        "shape": [
+          2
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block7.layer0.ffn_branch_projection_weight",
+        "shape": [
+          2,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block7.layer0.ffn_cos_skip",
+        "shape": [
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block7.layer0.ffn_expand_weight",
+        "shape": [
+          2,
+          4,
+          2,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block7.layer0.ffn_output_projection_weight",
+        "shape": [
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block7.layer0.projection_weight",
+        "shape": [
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block7.layer0.qkv_weight",
+        "shape": [
+          64,
+          192
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block70.layer0.attn_bias",
+        "shape": [
+          1,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block70.layer0.attn_cos_skip",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block70.layer0.attn_scale",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block70.layer0.blend_scale",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block70.layer0.ffn_cos_skip",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block70.layer0.inp_merge_cos",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block70.layer0.inp_merge_sin",
+        "shape": [
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block70.layer0.out_conv_weight",
+        "shape": [
+          16,
+          4
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block70.layer0.out_gain",
+        "shape": [
+          16,
+          4
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block70.layer0.projection_weight",
+        "shape": [
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block70.layer0.qkv_weight",
+        "shape": [
+          32,
+          96
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block70.layer0.weight1",
+        "shape": [
+          32,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block70.layer0.weight2",
+        "shape": [
+          128,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block8.layer0.attn_bias",
+        "shape": [
+          2,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block8.layer0.attn_cos_skip",
+        "shape": [
+          64
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block8.layer0.attn_scale",
+        "shape": [
+          2
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block8.layer0.ffn_branch_projection_weight",
+        "shape": [
+          2,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block8.layer0.ffn_cos_skip",
+        "shape": [
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block8.layer0.ffn_expand_weight",
+        "shape": [
+          2,
+          4,
+          2,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block8.layer0.ffn_output_projection_weight",
+        "shape": [
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block8.layer0.projection_weight",
+        "shape": [
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block8.layer0.qkv_weight",
+        "shape": [
+          64,
+          192
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block8.layer0.weight0",
+        "shape": [
+          64,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block9.layer0.attn_bias",
+        "shape": [
+          4,
+          64,
+          64
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block9.layer0.attn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float32",
+        "name": "block9.layer0.attn_scale",
+        "shape": [
+          4
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block9.layer0.ffn_branch_projection_weight",
+        "shape": [
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block9.layer0.ffn_cos_skip",
+        "shape": [
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block9.layer0.ffn_expand_weight",
+        "shape": [
+          4,
+          4,
+          4,
+          32,
+          32
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block9.layer0.ffn_output_projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block9.layer0.projection_weight",
+        "shape": [
+          128,
+          128
+        ]
+      },
+      {
+        "dataType": "float16",
+        "name": "block9.layer0.qkv_weight",
+        "shape": [
+          128,
+          384
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+ "W1": {
+  "offset": 0,
+  "k": 16,
+  "n": 32,
+  "dtype": "half"
+ },
+ "W2": {
+  "offset": 1024,
+  "k": 32,
+  "n": 64,
+  "dtype": "half"
+ },
+ "W3": {
+  "offset": 5120,
+  "k": 64,
+  "n": 64,
+  "dtype": "half"
+ },
+ "W4": {
+  "offset": 13312,
+  "k": 32,
+  "n": 32,
+  "dtype": "half"
+ },
+ "W3b": {
+  "offset": 15360,
+  "k": 64,
+  "n": 64,
+  "dtype": "half"
+ },
+ "W4b": {
+  "offset": 23552,
+  "k": 32,
+  "n": 32,
+  "dtype": "half"
+ },
+ "W5": {
+  "offset": 25600,
+  "k": 32,
+  "n": 128,
+  "dtype": "half"
+ },
+ "W6": {
+  "offset": 33792,
+  "k": 128,
+  "n": 32,
+  "dtype": "half"
+ },
+ "W7": {
+  "offset": 41984,
+  "k": 128,
+  "n": 64,
+  "dtype": "half"
+ },
+ "C1": {
+  "offset": 58368,
+  "n": 32,
+  "rows": 16,
+  "dtype": "float"
+ },
+ "C5": {
+  "offset": 60416,
+  "n": 128,
+  "rows": 16,
+  "dtype": "float"
+ },
+ "C7": {
+  "offset": 68608,
+  "n": 64,
+  "rows": 16,
+  "dtype": "float"
+ },
+ "C0z": {
+  "offset": 72704,
+  "n": 64,
+  "rows": 16,
+  "dtype": "float"
+ },
+ "Rb1": {
+  "offset": 76800,
+  "n": 32,
+  "dtype": "half"
+ },
+ "G1": {
+  "offset": 76864,
+  "n": 32,
+  "dtype": "half"
+ },
+ "G2": {
+  "offset": 76928,
+  "n": 32,
+  "dtype": "half"
+ },
+ "B6": {
+  "offset": 76992,
+  "n": 32,
+  "dtype": "half"
+ },
+ "Zero32": {
+  "offset": 77056,
+  "n": 32,
+  "dtype": "half"
+ },
+ "B5v": {
+  "offset": 77120,
+  "n": 128,
+  "dtype": "half"
+ }
+}

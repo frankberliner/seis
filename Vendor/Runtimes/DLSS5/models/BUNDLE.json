@@ -1,0 +1,10 @@
+{
+  "format": "dlssmac-bundled-model-v1",
+  "architecture": "mlxdlss.neural-rendering-transformer.v1",
+  "filesSHA256": {
+    "NeuralRendering.dlssmodel/manifest.json": "9a5dd1406e14f1316f8f12528de0a77387ddb46a528036ef2d7f0c677b3049af",
+    "NeuralRendering.dlssmodel/weights.safetensors": "5a2c60e7724ffb75f8a053479f0910182128509be7f040915ff25734c270ca93",
+    "dlssnr-weights-native-fp8.safetensors": "07d5f1b63c21778807ce5657ee587becce5aeed417daa6b71fcdcb4f43119f40"
+  },
+  "nvidiaDLLIncluded": false
+}

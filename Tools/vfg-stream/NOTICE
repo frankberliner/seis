@@ -1,0 +1,11 @@
+vfg-stream
+
+Sources/vfg-stream/FrameGeneration.swift and Sources/vfg-stream/FrameGenerationFusedConv.swift are copied
+unmodified from MLX-DLSS (https://github.com/iamwavecut/MLX-DLSS, commit e6e030caabe5f023bf367dd8328718f7ef8fcf3e,
+Sources/DLSSMLX/), the upstream that DLSSMac (https://github.com/Mappsnet7/DLSSMac) is built on.
+They are licensed under the Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0
+
+Sources/vfg-stream/main.swift is a rewrite of DLSSMac's FrameGenStreamCommand.swift for Seis. It keeps the
+stdin/stdout protocol and fixes per-frame memory retention (see the comment at the top of main.swift).
+
+The VFG weights (dlssg-weights-fp16.safetensors) were converted from NVIDIA's runtime and remain NVIDIA's property.
